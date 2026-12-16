@@ -19,7 +19,7 @@ Membantu pengguna menemukan profesi dan jalur pengembangan diri yang sesuai deng
 1. Clone repository ini ke komputer kamu:
 
    ```bash
-   git clone https://github.com/<username-kamu>/final-project-py3.git
+   git clone https://github.com/WahyuGGssss/final-project-py3.git
    cd final-project-py3
    ```
 
@@ -38,6 +38,5 @@ Membantu pengguna menemukan profesi dan jalur pengembangan diri yang sesuai deng
 4. Isi database profesi menggunakan format input JSON (`professions.json`) dengan kolom `name`, `category`, `target_audience`, `description`, `required_skills`, `first_step`, dan `keywords`, lalu jalankan script pengisian database dan bot:
 
    ```bash
-   python seed_data.py
    python bot.py
    ```
